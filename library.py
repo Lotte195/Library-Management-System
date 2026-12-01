@@ -55,7 +55,7 @@ class library():
                 result.append(x)
 
         if len(result) == 0:
-           raise searchError("No book retirieved")
+           raise searchError("No book retrieved")
         return result
 
     def search_by_author(self, name: str):

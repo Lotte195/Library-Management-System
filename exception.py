@@ -45,4 +45,4 @@ class searchError(Exception):
         self.message = input
 
     def __str__(self):
-        return(f"The book can not be retirved {self.message}")
+        return(f"The book can not be retrieved {self.message}")
